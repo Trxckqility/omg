@@ -1,0 +1,10 @@
+{
+  "appId": "com.aramco.cycomm",
+  "appName": "Ledger Live",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#0D0D10"
+  }
+}
